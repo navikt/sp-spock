@@ -1,6 +1,6 @@
-rootProject.name = "spock"
+rootProject.name = "sp-spock-parent"
 include(
-    "spock",
+    "sp-spock",
     "opprydding-dev",
 )
 

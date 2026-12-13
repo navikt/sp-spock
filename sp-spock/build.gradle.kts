@@ -1,5 +1,5 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
 }
 
 sykepengerDeployable {
@@ -12,8 +12,8 @@ dependencies {
     implementation(libs.hikaricp)
     implementation(libs.postgresql)
     implementation(libs.kotliquery)
-    implementation(libs.sykepengerLibs.logging)
+    implementation(libs.sp.libs.logging)
 
     testImplementation(libs.tbd.libs.rapids.and.rivers.test)
-    testImplementation(testFixtures(libs.sykepengerLibs.postgres))
+    testImplementation(testFixtures(libs.sp.libs.postgres))
 }

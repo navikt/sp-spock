@@ -1,6 +1,6 @@
 # Spock
-[![main - spock](https://github.com/navikt/helse-spock/actions/workflows/main-spock.yml/badge.svg)](https://github.com/navikt/helse-spock/actions/workflows/main-spock.yml)
-[![main - opprydding-dev](https://github.com/navikt/helse-spock/actions/workflows/main-opprydding-dev.yml/badge.svg)](https://github.com/navikt/helse-spock/actions/workflows/main-opprydding-dev.yml)
+[![main - sp-spock](https://github.com/navikt/sp-spock/actions/workflows/main-sp-spock.yml/badge.svg)](https://github.com/navikt/sp-spock/actions/workflows/main-sp-spock.yml)
+[![main - opprydding-dev](https://github.com/navikt/sp-spock/actions/workflows/main-opprydding-dev.yml/badge.svg)](https://github.com/navikt/sp-spock/actions/workflows/main-opprydding-dev.yml)
 
 Sender påminnelser til Spleis for vedtaksperioder som har stått lenge i samme tilstand, slik at Spleis kan prøve å komme videre med dem.
 
@@ -19,8 +19,10 @@ Sender påminnelser til Spleis for vedtaksperioder som har stått lenge i samme 
 
 | Modul | Hva den gjør |
 |---|---|
-| `spock/` | Selve appen |
+| `sp-spock/` | Selve appen |
 | `opprydding-dev/` | Egen app som sletter personer fra databasen i dev |
+
+Imagene heter `sp-spock` og `sp-spock-opprydding-dev` etter repoet. Nais-applikasjonene heter av historiske grunner `spock` og `spock-opprydding-dev`, og ikke `sp-spock` og `sp-spock-opprydding-dev`.
 
 ## Henvendelser
 Spørsmål knyttet til koden eller prosjektet kan stilles som issues her på GitHub.

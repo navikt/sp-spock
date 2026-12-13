@@ -1,10 +1,9 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
 }
 
 sykepengerDeployable {
     mainClass = "no.nav.helse.spock.opprydding_dev.AppKt"
-    imageName = "${rootProject.name}-opprydding-dev"
 }
 
 dependencies {
@@ -13,9 +12,9 @@ dependencies {
     implementation(libs.postgresql)
     implementation(libs.kotliquery)
     implementation(libs.cloud.sql.postgres.socket.factory)
-    implementation(libs.sykepengerLibs.logging)
+    implementation(libs.sp.libs.logging)
 
-    testImplementation(project(":spock"))
+    testImplementation(project(":sp-spock"))
     testImplementation(libs.tbd.libs.rapids.and.rivers.test)
-    testImplementation(testFixtures(libs.sykepengerLibs.postgres))
+    testImplementation(testFixtures(libs.sp.libs.postgres))
 }
