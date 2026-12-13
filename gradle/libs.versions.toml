@@ -1,6 +1,6 @@
 [versions]
 sykepengerGradlePlugins = "20261213.1315"
-tbd-libs = "20261210.0930"
+tbd-libs = "20261213.0952"
 
 [libraries]
 cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.2"
